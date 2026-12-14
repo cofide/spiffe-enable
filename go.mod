@@ -7,7 +7,7 @@ require (
 	github.com/go-logr/logr v1.4.4
 	github.com/hashicorp/hcl/v2 v2.25.0
 	github.com/onsi/ginkgo/v2 v2.36.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.45.0
 	github.com/spiffe/go-spiffe/v2 v2.10.0
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.4
